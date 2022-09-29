@@ -61,7 +61,7 @@ installing software, you may need to request administration rights for the insta
 2. Install packages required for the app by running the following in your console
 
     ```{r}
-    install.packages(c('config', 'golem','shiny', 'catR','DT', 'here', 'keys', 'shinyjs','tibble','tidyr','dplyr','pkgload','htmltools', 'rmarkdown', 'markdown', 'magrittr', 'knitr', 'ggplot2))
+    install.packages(c('config', 'golem','shiny', 'catR','DT', 'here', 'keys', 'shinyjs','tibble','tidyr','dplyr','pkgload','htmltools', 'rmarkdown', 'markdown', 'magrittr', 'knitr', 'ggplot2'))
     ```
 
 3. The app can then be run by entering the following code in the console
