@@ -51,7 +51,7 @@ installing software, you may need to request administration rights for the insta
 
     ```{r}
     library(pnt)
-    acom::run_app()
+    put::run_app()
     ```
 
 ### Option 2. Remote access to the app, run locally
